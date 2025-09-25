@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spanish Flashcards</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1><a href="#">Flashcards</a></h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#decks">Decks</a></li>
+                <li><a href="#study">Study</a></li>
+                <li><a href="#quiz">Quiz</a></li>
+                <li><a href="#statistics">Statistics</a></li>
+            </ul>
+            <div class="burger">
+                <div class="line1"></div>
+                <div class="line2"></div>
+                <div class="line3"></div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="decks">
+            <h2>Decks</h2>
+            <div id="deck-management">
+                <form id="add-deck-form">
+                    <input type="text" id="deck-name" placeholder="Deck Name" required>
+                    <input type="text" id="deck-topic" placeholder="Deck Topic">
+                    <button type="submit">Add Deck</button>
+                </form>
+                <div id="deck-list">
+                    <!-- Decks will be dynamically added here -->
+                </div>
+            </div>
+        </section>
+        <section id="card-view" class="hidden">
+            <h2 id="card-view-deck-name"></h2>
+            <button id="back-to-decks">Back to Decks</button>
+            <div id="card-management">
+                <form id="add-card-form">
+                    <input type="text" id="card-spanish" placeholder="Spanish Word" required>
+                    <input type="text" id="card-english" placeholder="English Translation" required>
+                    <input type="text" id="card-pronunciation" placeholder="Pronunciation">
+                    <textarea id="card-example-spanish" placeholder="Example Sentence (Spanish)"></textarea>
+                    <textarea id="card-example-english" placeholder="Example Sentence (English)"></textarea>
+                    <button type="submit">Add Card</button>
+                </form>
+                <div id="card-list">
+                    <!-- Cards will be dynamically added here -->
+                </div>
+            </div>
+        </section>
+        <section id="study" class="hidden">
+            <h2>Study Mode</h2>
+            <div id="study-session">
+                <p id="progress-indicator"></p>
+                <div id="flashcard-container">
+                    <div id="flashcard">
+                        <div class="card-front"></div>
+                        <div class="card-back"></div>
+                    </div>
+                </div>
+                <div id="study-controls">
+                    <button id="wrong-btn" class="hidden">Got it Wrong</button>
+                    <button id="right-btn" class="hidden">Got it Right</button>
+                </div>
+                <button id="exit-study-btn">Exit Study Session</button>
+            </div>
+        </section>
+        <section id="quiz" class="hidden">
+            <h2>Quiz Mode</h2>
+            <!-- Quiz mode content will go here -->
+        </section>
+        <section id="statistics" class="hidden">
+            <h2>Statistics</h2>
+            <!-- Statistics content will go here -->
+        </section>
+    </main>
+
+    <script src="js/storage.js"></script>
+    <script src="js/deck-manager.js"></script>
+    <script src="js/card-manager.js"></script>
+    <script src="js/study-session.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
